@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """honest-gmail-mcp — minimal Gmail MCP server, one Google account per instance.
 
 Exposes 6 tools over MCP stdio: search_messages, get_message, send_message,

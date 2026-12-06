@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Tests for _build_mime: headers and attachments with non-ASCII text must stay valid RFC 5322.
 
 Run: python -m unittest discover -s tests

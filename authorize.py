@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """Authorize a Google account into a token file for honest-gmail-mcp.
 
 One codebase can serve several Gmail accounts: each account gets its own token
