@@ -1,18 +1,39 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "honest-gmail-mcp",
-  "description": "Local MCP server for Gmail — send, search, label emails with your Google account. No cloud middle.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-gmail-mcp",
+  "title": "Gmail (local)",
+  "description": "Local MCP server for Gmail: send, search and label emails with your own Google account.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-gmail-mcp",
     "source": "github"
   },
-  "version": "0.2.1",
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-gmail-mcp",
+  "version": "0.2.2",
   "packages": [
     {
-      "registry_name": "pypi",
-      "name": "honest-gmail-mcp",
-      "version": "0.2.1",
-      "runtime_hint": "uvx"
+      "registryType": "pypi",
+      "identifier": "honest-gmail-mcp",
+      "version": "0.2.2",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GMAIL_CREDENTIALS_PATH",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "filepath",
+          "description": "Absolute path to your Google OAuth client file (credentials.json)."
+        },
+        {
+          "name": "GMAIL_TOKEN_PATH",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "filepath",
+          "description": "Absolute path where the OAuth token (token.json) is stored."
+        }
+      ]
     }
   ]
 }

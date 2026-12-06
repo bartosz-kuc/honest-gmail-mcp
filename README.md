@@ -1,5 +1,7 @@
 # honest-gmail-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-gmail-mcp -->
+
 Local Gmail MCP server. Your emails never leave your machine except to Google. No third party in the middle.
 
 ## Why this exists
